@@ -1,0 +1,26 @@
+{
+  "experiment": "rgbd_early_fusion",
+  "approach": "depth_in_blue_channel",
+  "depth_source": "Pre-computed MiDaS (relative depth, not metric)",
+  "images_evaluated": 5000,
+  "total_detections": 31214,
+  "avg_inference_ms": 16.58084579619873,
+  "metrics": {
+    "description": "YOLOv8m RGB-D Early Fusion (COCO val2017)",
+    "mAP_50_95": 0.39651191196998664,
+    "mAP_50": 0.5181529931535263,
+    "mAP_75": 0.43210594996144785,
+    "mAP_small": 0.2084692281463966,
+    "mAP_medium": 0.4404507015061472,
+    "mAP_large": 0.5684489592353259,
+    "AR_1": 0.3142652759687424,
+    "AR_10": 0.45019562635670257,
+    "AR_100": 0.4566661412209669
+  },
+  "baseline_comparison": {
+    "rgb_mAP_50_95": 0.447,
+    "rgb_mAP_50": 0.582,
+    "rgbd_mAP_50_95": 0.39651191196998664,
+    "rgbd_mAP_50": 0.5181529931535263
+  }
+}

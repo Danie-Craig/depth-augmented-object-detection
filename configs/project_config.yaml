@@ -1,0 +1,71 @@
+# ============================================================
+# Depth-Augmented Object Detection with Thermal
+# ============================================================
+
+# --- Datasets ---
+datasets:
+  coco:
+    root: "data/coco"
+    train_images: "data/coco/train2017"
+    val_images: "data/coco/val2017"
+    train_annotations: "data/coco/annotations/instances_train2017.json"
+    val_annotations: "data/coco/annotations/instances_val2017.json"
+
+  nyu_depth_v2:
+    root: "data/nyu_depth_v2"
+    description: "Real RGB-D pairs from indoor scenes (1449 labeled pairs)"
+
+  flir_adas:
+    root: "data/flir_adas"
+    description: "Aligned RGB-thermal pairs for autonomous driving"
+    # FLIR ADAS v2 has ~26K annotated thermal images
+    # Classes: person, bicycle, car, dog (subset of COCO classes)
+
+# --- YOLOv8 Configuration ---
+yolo:
+  model_size: "yolov8m.pt"  # Medium — good balance of speed and accuracy
+  imgsz: 640
+  epochs_baseline: 50
+  epochs_finetune: 100       # Fewer epochs for fine-tuning
+  batch_size: 16
+  device: "cuda:0"
+  patience: 10              # Early stopping patience
+  workers: 8
+
+# --- Depth Estimation ---
+depth:
+  midas_model: "DPT_Large"  # Options: DPT_Large, DPT_Hybrid, MiDaS_small
+  # DPT_Large is most accurate, MiDaS_small is fastest
+  output_format: "relative"  # MiDaS outputs relative depth (not metric)
+
+# --- Calibration ---
+calibration:
+  checkerboard_size: [9, 6]     # Inner corners (columns, rows)
+  square_size_mm: 25.0          # Physical size of each square
+  num_images: 20                # Number of calibration images to use
+
+# --- Robustness Testing ---
+robustness:
+  conditions:
+    - name: "clean"
+      params: {}
+    - name: "low_light_moderate"
+      params: { gamma: 2.0 }
+    - name: "low_light_severe"
+      params: { gamma: 4.0 }
+    - name: "overexposure"
+      params: { factor: 2.5 }
+    - name: "fog"
+      params: { intensity: 0.5 }
+    - name: "motion_blur"
+      params: { kernel_size: 15 }
+    - name: "noise"
+      params: { std: 30.0 }
+  eval_images: 200  # Number of images per condition
+
+# --- Classes of interest ---
+# Overlap between COCO and FLIR ADAS
+shared_classes:
+  - "person"
+  - "bicycle"
+  - "car"

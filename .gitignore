@@ -1,0 +1,30 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Data (too large for git)
+/data/
+datasets/
+
+# Model weights
+checkpoints/
+runs/
+*.pt
+*.onnx
+
+# YOLO cache files
+*.cache
+
+# Large derived datasets inside results
+results/thermal/flir_thermal*/
+results/robustness/vis/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.dbproject_tree.txt

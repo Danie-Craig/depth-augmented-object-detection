@@ -1,0 +1,114 @@
+{
+  "clean": {
+    "rgb": {
+      "avg_detections": 6.8486,
+      "avg_confidence": 0.6328068210836139,
+      "avg_latency_ms": 17.228282770591612,
+      "detection_rate": 0.9884,
+      "images_tested": 5000
+    },
+    "rgbd": {
+      "avg_detections": 6.2428,
+      "avg_confidence": 0.629487870496783,
+      "avg_latency_ms": 16.258077835408038,
+      "detection_rate": 0.983,
+      "images_tested": 5000
+    }
+  },
+  "low_light_moderate": {
+    "rgb": {
+      "avg_detections": 6.53,
+      "avg_confidence": 0.6280023868470973,
+      "avg_latency_ms": 17.027720946972842,
+      "detection_rate": 0.988,
+      "images_tested": 5000
+    },
+    "rgbd": {
+      "avg_detections": 5.9332,
+      "avg_confidence": 0.6270072187868975,
+      "avg_latency_ms": 16.576388961989142,
+      "detection_rate": 0.9836,
+      "images_tested": 5000
+    }
+  },
+  "low_light_severe": {
+    "rgb": {
+      "avg_detections": 5.3992,
+      "avg_confidence": 0.6134864819599163,
+      "avg_latency_ms": 17.022268035610615,
+      "detection_rate": 0.978,
+      "images_tested": 5000
+    },
+    "rgbd": {
+      "avg_detections": 4.947,
+      "avg_confidence": 0.6177329623701598,
+      "avg_latency_ms": 16.56364097755577,
+      "detection_rate": 0.9704,
+      "images_tested": 5000
+    }
+  },
+  "overexposure": {
+    "rgb": {
+      "avg_detections": 6.1936,
+      "avg_confidence": 0.6082619706255864,
+      "avg_latency_ms": 17.007192935621426,
+      "detection_rate": 0.9832,
+      "images_tested": 5000
+    },
+    "rgbd": {
+      "avg_detections": 5.2672,
+      "avg_confidence": 0.6095142319339032,
+      "avg_latency_ms": 16.546975470655887,
+      "detection_rate": 0.9698,
+      "images_tested": 5000
+    }
+  },
+  "fog": {
+    "rgb": {
+      "avg_detections": 6.6676,
+      "avg_confidence": 0.6329816720230591,
+      "avg_latency_ms": 17.090340180919156,
+      "detection_rate": 0.989,
+      "images_tested": 5000
+    },
+    "rgbd": {
+      "avg_detections": 6.0206,
+      "avg_confidence": 0.6293217253089802,
+      "avg_latency_ms": 16.631378207169472,
+      "detection_rate": 0.9812,
+      "images_tested": 5000
+    }
+  },
+  "motion_blur": {
+    "rgb": {
+      "avg_detections": 3.3566,
+      "avg_confidence": 0.6006118220094062,
+      "avg_latency_ms": 22.709380312993016,
+      "detection_rate": 0.9438,
+      "images_tested": 5000
+    },
+    "rgbd": {
+      "avg_detections": 2.7362,
+      "avg_confidence": 0.5931503192220948,
+      "avg_latency_ms": 22.17352173281688,
+      "detection_rate": 0.8994,
+      "images_tested": 5000
+    }
+  },
+  "noise": {
+    "rgb": {
+      "avg_detections": 5.413,
+      "avg_confidence": 0.600855719492613,
+      "avg_latency_ms": 19.389703771573842,
+      "detection_rate": 0.978,
+      "images_tested": 5000
+    },
+    "rgbd": {
+      "avg_detections": 4.8638,
+      "avg_confidence": 0.5980598671571896,
+      "avg_latency_ms": 18.829957256767376,
+      "detection_rate": 0.9668,
+      "images_tested": 5000
+    }
+  }
+}

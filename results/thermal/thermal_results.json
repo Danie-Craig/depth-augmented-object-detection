@@ -1,0 +1,12 @@
+{
+  "rgb_on_thermal": {
+    "description": "Pre-trained RGB model evaluated on thermal images",
+    "mAP50": 0.2429677171461373,
+    "mAP50_95": 0.16205077116322686
+  },
+  "finetuned_on_thermal": {
+    "description": "YOLOv8 fine-tuned on thermal images",
+    "mAP50": 0.6248732578913734,
+    "mAP50_95": 0.372678720613671
+  }
+}
